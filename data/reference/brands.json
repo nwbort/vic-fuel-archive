@@ -256,13 +256,18 @@
       "type": "independent"
     },
     {
+      "id": "a03Ol00000RnmwqIAB",
+      "name": "Jamieson Service Station",
+      "type": "independent"
+    },
+    {
       "id": "a03Ol00000a8mvaIAA",
       "name": "Jamieson Service Station",
       "type": "independent"
     },
     {
-      "id": "a03Ol00000RnmwqIAB",
-      "name": "Jamieson Service Station",
+      "id": "a03Ol00000nUvO2IAK",
+      "name": "Jamo Central",
       "type": "independent"
     },
     {
@@ -452,6 +457,11 @@
     },
     {
       "id": "a03Ol00000nG3LtIAK",
+      "name": "Shell Express",
+      "type": "major"
+    },
+    {
+      "id": "a03Ol00000nOORZIA4",
       "name": "Shell Express",
       "type": "major"
     },
